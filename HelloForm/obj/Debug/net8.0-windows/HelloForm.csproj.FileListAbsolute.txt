@@ -1,0 +1,16 @@
+C:\Users\nomis\source\repos\HelloForm\HelloForm\bin\Debug\net8.0-windows\HelloForm.exe
+C:\Users\nomis\source\repos\HelloForm\HelloForm\bin\Debug\net8.0-windows\HelloForm.deps.json
+C:\Users\nomis\source\repos\HelloForm\HelloForm\bin\Debug\net8.0-windows\HelloForm.runtimeconfig.json
+C:\Users\nomis\source\repos\HelloForm\HelloForm\bin\Debug\net8.0-windows\HelloForm.dll
+C:\Users\nomis\source\repos\HelloForm\HelloForm\bin\Debug\net8.0-windows\HelloForm.pdb
+C:\Users\nomis\source\repos\HelloForm\HelloForm\obj\Debug\net8.0-windows\HelloForm.Form1.resources
+C:\Users\nomis\source\repos\HelloForm\HelloForm\obj\Debug\net8.0-windows\HelloForm.csproj.GenerateResource.cache
+C:\Users\nomis\source\repos\HelloForm\HelloForm\obj\Debug\net8.0-windows\HelloForm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nomis\source\repos\HelloForm\HelloForm\obj\Debug\net8.0-windows\HelloForm.AssemblyInfoInputs.cache
+C:\Users\nomis\source\repos\HelloForm\HelloForm\obj\Debug\net8.0-windows\HelloForm.AssemblyInfo.cs
+C:\Users\nomis\source\repos\HelloForm\HelloForm\obj\Debug\net8.0-windows\HelloForm.csproj.CoreCompileInputs.cache
+C:\Users\nomis\source\repos\HelloForm\HelloForm\obj\Debug\net8.0-windows\HelloForm.dll
+C:\Users\nomis\source\repos\HelloForm\HelloForm\obj\Debug\net8.0-windows\refint\HelloForm.dll
+C:\Users\nomis\source\repos\HelloForm\HelloForm\obj\Debug\net8.0-windows\HelloForm.pdb
+C:\Users\nomis\source\repos\HelloForm\HelloForm\obj\Debug\net8.0-windows\HelloForm.genruntimeconfig.cache
+C:\Users\nomis\source\repos\HelloForm\HelloForm\obj\Debug\net8.0-windows\ref\HelloForm.dll
